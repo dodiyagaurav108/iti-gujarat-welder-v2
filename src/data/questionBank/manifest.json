@@ -1,0 +1,12 @@
+{
+  "version": "2026.2.0-tt-es",
+  "updatedAt": "2026-12-02",
+  "notes": "Gujarat ITI Welder 2026 local question bank: 450 Trade Theory (TT) + 193 Employability Skills (ES) questions integrated verbatim (57 Missing Question placeholders excluded). Awaiting TT Figures ZIP and WCS/ED files.",
+  "expectedSourceFiles": [
+    "Welder_TT_2026_Blooket_Fixed.csv",
+    "Welder_ES_Blooket_2026.csv",
+    "Welder_TT_Figures.zip",
+    "Welder_WCS_ED_2026.pdf",
+    "Welder_WCS_ED_Figures.zip"
+  ]
+}
